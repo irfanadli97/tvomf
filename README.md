@@ -74,8 +74,10 @@ Motion is the point, so stills undersell it, but here is the curve standing stil
 
 ## Getting it
 
-Downloads are on the [releases page](https://github.com/irfanadli97/tvomf/releases). Each jar's
-name ends with the game version it is for; take the newest one for yours.
+Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/theres-a-visor-on-my-face)
+(also through the CurseForge app) or from the [releases page](https://github.com/irfanadli97/tvomf/releases).
+Each jar's name ends with the game version it is for; take the newest one for yours. On CurseForge
+the beta and alpha files only show if your profile is set to receive them.
 
 | Minecraft | Status | Java | How far it has been tested |
 |---|---|---|---|
